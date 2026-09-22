@@ -1,0 +1,4 @@
+*.o
+ecs
+compile_commands.json
+.cache
