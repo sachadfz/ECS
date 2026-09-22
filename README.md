@@ -1,6 +1,6 @@
 # The Super ECS by me
 
-This repository contains my own Entity Component System, which I think is great and quite modular. Besides my belief in the greatness of this code, I do think that I could use references instead of pointers and throw erros instead of returning nullptr. This could be a change I have to make in a near future.
+This repository contains my own Entity Component System, which I think is great and quite modular. Despite my belief in the greatness of this code, I do think that I could use references instead of pointers and throw erros instead of returning nullptr. This could be a change I have to make in a near future.
 
 ## Entities
 
