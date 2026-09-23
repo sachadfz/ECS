@@ -16,9 +16,8 @@ int main(void) {
     ecs::Registry registry = ecs::Registry();
     ecs::PositionComponent pc = {10, 10};
     ecs::VelocityComponent vc = {10, 10};
-    ecs::StatsComponent sc = {100, std::pair(10, 15), std::pair(10, 10), 500};
 
-    ecs::EntityId id = registry.getEntityManager().createEntityWithComponents(registry.getComponentManager(), pc, vc, sc);
+    ecs::EntityId id = registry.getEntityManager().createEntityWithComponents(registry.getComponentManager(), pc, vc);
     registry.getSystemManager().addSystem<ecs::MovementSystem>();
     auto e = registry.getComponentManager().getComponent<ecs::PositionComponent>(id);
     std::cout << e->pos_x << std::endl;
