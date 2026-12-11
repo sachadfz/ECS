@@ -3,7 +3,7 @@
 #include "ComponentManager.hpp"
 namespace ecs {
     class ISystem {
-        public:j
+        public:jj
             virtual ~ISystem() = default;
 
             virtual void update(ComponentManager &) = 0;
